@@ -57,7 +57,7 @@ Download the latest installer from:
 
 ➡ **Releases**
 
-https://github.com/HassanElHussainy/MESOVAH-AI/releases
+[https://github.com/HassanElHussainy/MESOVAH-AI/releases](https://github.com/HassanElHussainy/MESOVAH-AI-BETA/releases/tag/v1.1-beta)
 
 Run:
 
